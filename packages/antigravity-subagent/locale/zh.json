@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Antigravity 子代理",
+    "description": "通过原生 ACP 将一次性任务委派给 Antigravity CLI，并保持沙箱开启。"
+  }
+}

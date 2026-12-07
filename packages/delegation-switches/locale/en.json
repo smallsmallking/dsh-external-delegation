@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "External delegation",
+    "description": "User-controlled switches that authorize the external Codex and Antigravity subagents, plus the delegation policy injected into agents."
+  },
+  "settings": {
+    "title": "External delegation",
+    "description": "Authorize external subagents. Each switch is independent; delegation happens only when you enable it.",
+    "codex": "Allow Codex subagent",
+    "antigravity": "Allow Antigravity subagent",
+    "codexHint": "When on, the agent may delegate suitable tasks to Codex. Requires a valid Codex account and available quota.",
+    "antigravityHint": "When on, the agent may delegate suitable tasks to Antigravity over native ACP.",
+    "save": "Save",
+    "saving": "Saving…",
+    "saveFailed": "The deployment did not accept these values; they were left for you to correct.",
+    "readOnly": "This deployment stores settings read-only.",
+    "unavailable": "This plugin is not loaded, so it cannot be configured right now."
+  }
+}

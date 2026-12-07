@@ -1,0 +1,30 @@
+- insert:
+    - id: subagent-antigravity
+      name: '@deepseek-ai/dsh-subagent-acp'
+      config:
+        providerName: antigravity
+        # Wrapper injects session/set_model after session/new so the selected
+        # model + effort apply at task start; it reads .agy-delegation.json.
+        command: __NODE_BIN__
+        args:
+          - __ACP_WRAPPER__
+          - __AGY_CONFIG__
+          - --sandbox
+        # 1) agy 的终端工具会在数据目录下建 bin/ 并注入 shell 封装脚本。本机 / 
+        #    为只读挂载，默认的 ~/.gemini/antigravity-cli 不可写，导致任何需要执行
+        #    命令的任务都失败（"failed to create bin directory: read-only file
+        #    system"），子代理最终因此不返回任何文本。故把 HOME 指向可写目录。
+        # 2) permission 必须是 allow：agy 每个工具调用都要走
+        #    session/request_permission，reject 会让它直接挂起到超时。
+        #    注：探针实测文本收集链路（AssistantOutputFold）本身是正确的。
+        permission: allow
+        env:
+          HOME: __AGY_HOME__
+__PROXY_ENV_LINES__
+    - id: tool-subagent-antigravity
+      name: '@deepseek-ai/dsh-tool-subagent'
+      config:
+        provider: antigravity
+        toolName: subagent_antigravity
+        maxDepth: provider-managed
+        modelSelection: false

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Antigravity subagent",
+    "description": "Delegate one-shot tasks to the Antigravity CLI over native ACP with sandbox enabled."
+  }
+}

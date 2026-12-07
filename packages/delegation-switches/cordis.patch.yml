@@ -1,0 +1,9 @@
+- insert:
+    - id: delegation-switches
+      name: '@local/dsh-delegation-switches'
+      config:
+        codexEnabled: false
+        antigravityEnabled: false
+        codexModel: gpt-6.2-sol
+        codexEffort: high
+        antigravityModelId: gemini-4-neon-high

@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "title": "外部委派",
+    "description": "由用户控制的开关，授权 Codex 与 Antigravity 外部子代理，并向智能体注入委派评判规则。"
+  },
+  "settings": {
+    "title": "外部委派",
+    "description": "授权外部子代理。两个开关互相独立；只有你开启后才会发生委派。",
+    "codex": "允许 Codex 子代理",
+    "antigravity": "允许 Antigravity 子代理",
+    "codexHint": "开启后，智能体可把合适的任务委派给 Codex。需要有效的 Codex 账号与可用额度。",
+    "antigravityHint": "开启后，智能体可通过原生 ACP 把合适的任务委派给 Antigravity。",
+    "save": "保存",
+    "saving": "保存中…",
+    "saveFailed": "本部署没有接受这些值，已保留供你修改。",
+    "readOnly": "本部署的设置为只读。",
+    "unavailable": "该插件当前未加载，暂时无法配置。"
+  }
+}
